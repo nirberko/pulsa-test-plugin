@@ -1,0 +1,16 @@
+{
+  "name": "pulsa-test-plugin",
+  "version": "1.0.0",
+  "description": "Dummy sports plugin for testing Pulsa enrichment",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
